@@ -1,25 +1,64 @@
-# Hi, I'm Iwo
+# Hey there! 👋 I'm Iwo
 
-I maintain the official [crDroid](https://crdroid.net) build for the **Nothing Phone (4a)** and make things for Android, Home Assistant and self-hosting. Based in Koszalin, Poland.
+[![crDroid](https://img.shields.io/badge/crDroid-official_maintainer-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://crdroid.net/frogger/13)
+[![Telegram](https://img.shields.io/badge/Telegram-crdroid__frogger-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/crdroid_frogger)
+[![FroggerLabs](https://img.shields.io/badge/GitHub-FroggerLabs-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/FroggerLabs)
 
-## crDroid on the Nothing Phone (4a)
+```python
+#!/usr/bin/env python3
 
-crDroid 13 (Android 17) for `frogger`. The stock Nothing Camera and the Glyph lights work too.
+class Maintainer:
+    def __init__(self):
+        self.name = "Iwo"
+        self.location = "Koszalin, Poland"
+        self.role = "crDroid maintainer & developer"
+        self.device = "Nothing Phone (4a) aka frogger"
+        self.languages = ["Polish", "English"]
+        self.interests = [
+            "Custom ROMs",
+            "Home Assistant",
+            "Self-hosting",
+            "Open-source software",
+        ]
 
-[Download](https://crdroid.net/frogger/13) · [Device tree](https://github.com/crdroidandroid/android_device_nothing_frogger) · [Kernel](https://github.com/crdroidandroid/android_kernel_nothing_sm7635) · [Telegram group](https://t.me/crdroid_frogger)
+    def say_hi(self):
+        print("Thanks for stopping by!")
+        print("Unlock your bootloader and have fun.")
 
-Before that I maintained PixelOS for the Sony Xperia 5 II (`pdx206`).
 
-## Projects
+me = Maintainer()
+me.say_hi()
+```
 
-| Project | What it does |
-|---|---|
-| [Zapping](https://github.com/bun1a-dev/Zapping) | Unofficial Orange TV GO client for Google TV and Android TV |
-| [marshall-multiroom](https://github.com/bun1a-dev/marshall-multiroom) | Marshall Multi-Room speakers in Home Assistant |
-| [umbrel-community-app-store](https://github.com/bun1a-dev/umbrel-community-app-store) | Shares a USB printer over the network from Umbrel (p910nd) |
-| [beamng-shifting-leds](https://github.com/bun1a-dev/beamng-shifting-leds) | Logitech G923 shift LEDs in BeamNG.drive, a Python port of [gamingdoom's project](https://github.com/gamingdoom/beamng-shifting-leds) |
-| [catt-service](https://github.com/bun1a-dev/catt-service) | Cast All The Things for Home Assistant, a fork of [miumida/catt](https://github.com/miumida/catt) |
+## 📱 crDroid on the Nothing Phone (4a)
 
-## Contact
+![Android 17](https://img.shields.io/badge/Android-17-3DDC84?style=flat-square&logo=android&logoColor=white)
+![crDroid 13](https://img.shields.io/badge/crDroid-13.x-1f6feb?style=flat-square)
+![frogger](https://img.shields.io/badge/device-frogger-black?style=flat-square)
 
-For ROM questions, use the [Telegram group](https://t.me/crdroid_frogger). For anything else, open an issue in the project's repo.
+I maintain the official crDroid build for `frogger`. The stock Nothing Camera and the Glyph lights work too.
+
+- ⬇️ [Download](https://crdroid.net/frogger/13)
+- 🌳 [Device tree](https://github.com/crdroidandroid/android_device_nothing_frogger)
+- 🐧 [Kernel](https://github.com/crdroidandroid/android_kernel_nothing_sm7635)
+
+Before that I unofficially maintained PixelOS for the Sony Xperia 5 II (`pdx206`).
+
+## 🚀 Featured projects
+
+- 📺 **[Zapping](https://github.com/bun1a-dev/Zapping)**: unofficial Orange TV GO client for Google TV and Android TV
+- 🔊 **[marshall-multiroom](https://github.com/bun1a-dev/marshall-multiroom)**: Marshall speakers in Home Assistant
+- 🖨️ **[umbrel-community-app-store](https://github.com/bun1a-dev/umbrel-community-app-store)**: shares a USB printer over the network from Umbrel
+- 🏎️ **[beamng-shifting-leds](https://github.com/bun1a-dev/beamng-shifting-leds)**: Logitech G923 shift LEDs in BeamNG.drive, a Python port of [gamingdoom's project](https://github.com/gamingdoom/beamng-shifting-leds)
+- 📡 **[catt-service](https://github.com/bun1a-dev/catt-service)**: Cast All The Things for Home Assistant, a fork of [miumida/catt](https://github.com/miumida/catt)
+
+## 🛠️ Tools I use
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Home Assistant](https://img.shields.io/badge/Home_Assistant-18BCF2?style=for-the-badge&logo=homeassistant&logoColor=white)
+
+## 📫 Find me
+
+ROM questions go to the [Telegram group](https://t.me/crdroid_frogger). For anything else, open an issue in the project's repo.

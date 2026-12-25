@@ -46,7 +46,7 @@ Before that I unofficially maintained PixelOS for the Sony Xperia 5 II (`pdx206`
 
 ## 🚀 Featured projects
 
-- 💻 **[yogabook-experiments](https://github.com/bun1a-dev/yogabook-experiments)**: Debian 13 on the Android Lenovo Yoga Book (YB1-X90), with touch and sound, and Windows 11 with touch, graphics and battery level
+- 💻 **[yogabook-experiments](https://github.com/bun1a-dev/yogabook-experiments)**: Debian 13 and Windows 11 on the Android Lenovo Yoga Book (YB1-X90), both with touch, sound and brightness control
 - 📺 **[Zapping](https://github.com/bun1a-dev/Zapping)**: unofficial Orange TV GO client for Google TV and Android TV
 - 🔊 **[marshall-multiroom](https://github.com/bun1a-dev/marshall-multiroom)**: Marshall speakers in Home Assistant
 - 🖨️ **[umbrel-community-app-store](https://github.com/bun1a-dev/umbrel-community-app-store)**: shares a USB printer over the network from Umbrel

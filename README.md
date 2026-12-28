@@ -48,7 +48,7 @@ Before that I unofficially maintained PixelOS for the Sony Xperia 5 II (`pdx206`
 
 - 💻 **[yogabook-experiments](https://github.com/bun1a-dev/yogabook-experiments)**: Debian 13 and Windows 11 on the Android Lenovo Yoga Book (YB1-X90), both with touch, sound and brightness control
 - 📺 **[Zapping](https://github.com/bun1a-dev/Zapping)**: unofficial Orange TV GO client for Google TV and Android TV
-- 🔊 **[marshall-multiroom](https://github.com/bun1a-dev/marshall-multiroom)**: Marshall speakers in Home Assistant
+- 🌡️ **[TECH-RS-Local](https://github.com/bun1a-dev/TECH-RS-Local)**: Local Firmware for the TECH ST-5060 Module (WiFi RS): Integrating TECH Heating Strips Using the TECH RS Protocol with Home Assistant, Without the Cloud
 - 🖨️ **[umbrel-community-app-store](https://github.com/bun1a-dev/umbrel-community-app-store)**: shares a USB printer over the network from Umbrel
 - 🏎️ **[beamng-shifting-leds](https://github.com/bun1a-dev/beamng-shifting-leds)**: Logitech G923 shift LEDs in BeamNG.drive, a Python port of [gamingdoom's project](https://github.com/gamingdoom/beamng-shifting-leds)
 - 📡 **[catt-service](https://github.com/bun1a-dev/catt-service)**: Cast All The Things for Home Assistant, a fork of [miumida/catt](https://github.com/miumida/catt)
